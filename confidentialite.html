@@ -31,14 +31,15 @@
 <p>Benoit Bruynbroeck, éditeur de Ritournelle. Pour toute question sur vos données : <a href="mailto:bruy.benoit@gmail.com">bruy.benoit@gmail.com</a>.</p>
 
 <h2>Sans compte</h2>
-<p>Vous pouvez écouter votre musique, parcourir votre bibliothèque, chercher dans le catalogue et relire les fiches gardées sur votre iPhone sans compte. Votre musique, votre bibliothèque et vos écoutes passent par Apple Music (MusicKit), directement entre votre iPhone et Apple ; Ritournelle n'en conserve rien sur un serveur.</p>
+<p>Vous pouvez écouter votre musique, parcourir votre bibliothèque, chercher dans le catalogue et relire les fiches gardées sur votre iPhone sans compte. Votre musique, votre bibliothèque et vos écoutes passent par Apple Music (MusicKit), directement entre votre iPhone et Apple ; Ritournelle n'en conserve rien sur un serveur. Avec un compte et votre accord, Découvrir envoie vos artistes et styles les plus écoutés, comme décrit plus bas.</p>
 
 <h2>Données traitées</h2>
 <table>
   <tr><th>Donnée</th><th>Pourquoi</th><th>Durée</th></tr>
   <tr><td>Identifiant de compte créé par Sign in with Apple (ni nom ni adresse e-mail ne sont demandés)</td><td>Ouvrir votre compte et compter vos fiches du jour</td><td>Jusqu'à la suppression du compte</td></tr>
-  <tr><td>Date de chaque fiche nouvellement rédigée pour vous</td><td>Appliquer la limite quotidienne de fiches</td><td>Jusqu'à la suppression du compte</td></tr>
+  <tr><td>Date de chaque fiche ou sélection de Découvrir nouvellement rédigée pour vous</td><td>Appliquer la limite quotidienne</td><td>Jusqu'à la suppression du compte</td></tr>
   <tr><td>Titre, artiste, code ISRC, album et date de sortie du morceau, notes éditoriales d'Apple Music, langue de l'app</td><td>Rédiger la fiche</td><td>La fiche obtenue est gardée sur le serveur et partagée entre tous, sans aucun lien avec vous</td></tr>
+  <tr><td>Vos artistes les plus écoutés (30 au plus) et vos styles les plus écoutés (4 au plus), des albums à vous proposer (40 au plus) avec leur présentation d'Apple Music, langue de l'app</td><td>Choisir et présenter la sélection de Découvrir</td><td>Le temps de la demande : Ritournelle ne les garde pas sur son serveur</td></tr>
   <tr><td>Signalements de fiches (fiche, motif, date)</td><td>Relire et corriger les fiches</td><td>Gardés ; le lien avec votre compte disparaît à sa suppression</td></tr>
   <tr><td>Avis « utile » ou « pas vraiment » sur une fiche (fiche, avis, date)</td><td>Améliorer la rédaction des fiches</td><td>Jusqu'à la suppression du compte</td></tr>
   <tr><td>Données techniques de connexion (adresse IP, date)</td><td>Sécurité et fonctionnement du serveur</td><td>Selon la durée des journaux de l'hébergeur</td></tr>
@@ -46,12 +47,14 @@
 <p>Aucune publicité, aucun outil de mesure d'audience, aucun pistage entre apps ou sites.</p>
 
 <h2>Rédaction par intelligence artificielle</h2>
-<p>Les fiches sont rédigées par une intelligence artificielle, à partir de recherches sur le web. Avant la première fiche, l'app vous demande votre accord. Seules les informations sur le morceau (titre, artiste, code ISRC, album, date de sortie, notes d'Apple Music sur l'album) et la langue de l'app sont envoyées ; rien qui vous identifie n'est transmis à l'IA ni au moteur de recherche. Les fiches peuvent contenir des erreurs : chacune cite ses sources et peut être signalée depuis l'app.</p>
+<p>Les fiches sont rédigées par une intelligence artificielle, à partir de recherches sur le web. Avant la première fiche, l'app vous demande votre accord, qui vaut pour les fiches et pour la sélection de Découvrir. Pour une fiche, les informations sur le morceau (titre, artiste, code ISRC, album, date de sortie, notes d'Apple Music sur l'album) et la langue de l'app sont envoyées. Les fiches peuvent contenir des erreurs : chacune cite ses sources et peut être signalée depuis l'app.</p>
+<p>Découvrir propose aussi une sélection d'albums choisie et présentée par l'IA. Pour cela, l'app envoie à Google Gemini, par notre serveur, les noms des artistes et des styles que vous écoutez le plus, des albums à vous proposer et la langue de l'app. Ces artistes sont classés sur votre iPhone d'après votre bibliothèque, vos écoutes récentes et ce que vous faites dans l'app (morceaux finis ou passés, fiches lues, J'aime) ; le détail de vos écoutes n'est pas envoyé. Le moteur de recherche ne reçoit rien de tout cela. Sans votre accord, Découvrir fonctionne sans cette sélection.</p>
+<p>Votre identité et votre compte ne sont transmis ni à l'IA ni au moteur de recherche.</p>
 
 <h2>Destinataires</h2>
 <ul>
   <li><strong>Supabase</strong> : hébergement du serveur, de la base de données et des comptes, dans un centre de données à Paris (Union européenne).</li>
-  <li><strong>Google (API Gemini)</strong> : rédaction des fiches, à partir des informations sur le morceau.</li>
+  <li><strong>Google (API Gemini)</strong> : rédaction des fiches, à partir des informations sur le morceau ; sélection de Découvrir, à partir de vos artistes et styles les plus écoutés.</li>
   <li><strong>Tavily</strong> : recherche web à partir des informations sur le morceau.</li>
   <li><strong>Apple</strong> : connexion avec Apple et lecture Apple Music, selon la politique de confidentialité d'Apple.</li>
   <li><strong>Wikimedia (Wikidata, Wikimedia Commons)</strong> : photos d'artistes sous licence libre, demandées directement par votre iPhone ; et, quand la recherche web est indisponible, articles de Wikipédia demandés par notre serveur à partir des informations sur le morceau.</li>
@@ -59,7 +62,7 @@
 <p>Ces prestataires peuvent traiter des données hors de l'Union européenne, notamment aux États-Unis, dans le cadre du Data Privacy Framework UE–États-Unis ou de clauses contractuelles types de la Commission européenne.</p>
 
 <h2>Sur votre iPhone</h2>
-<p>Les fiches lues, vos recherches récentes, votre accord pour les fiches et ce que Découvrir apprend de vos écoutes (morceaux finis ou passés, J'aime, choix du jour) restent sur votre iPhone. « Oublier ce que Découvrir a appris », dans Compte, efface ces derniers. La déconnexion efface les recherches récentes ; la suppression du compte efface aussi les fiches gardées.</p>
+<p>Les fiches lues, vos recherches récentes, votre accord pour l'IA et le détail de ce que Découvrir apprend de vos écoutes (morceaux finis ou passés, J'aime, choix du jour) restent sur votre iPhone ; seuls les noms d'artistes et de styles qui en ressortent sont envoyés pour la sélection de Découvrir. « Oublier ce que Découvrir a appris », dans Compte, efface ce qu'il a retenu de vos écoutes. La déconnexion efface les recherches récentes ; la suppression du compte efface aussi les fiches gardées.</p>
 
 <h2>Bases légales</h2>
 <p>L'exécution du service que vous demandez (compte, fiches, limite quotidienne), votre consentement pour la rédaction par IA, et l'intérêt légitime de l'éditeur pour la sécurité du serveur et le traitement des signalements.</p>
@@ -68,7 +71,7 @@
 <p>Vous pouvez accéder à vos données, les rectifier, les effacer, en limiter le traitement, vous y opposer, demander leur portabilité et retirer votre consentement. Le plus simple pour tout effacer : <em>Compte › Supprimer mon compte</em> dans l'app, qui supprime le compte sur le serveur et révoque la connexion avec Apple. Pour le reste, écrivez à <a href="mailto:bruy.benoit@gmail.com">bruy.benoit@gmail.com</a>. Vous pouvez aussi adresser une réclamation à la CNIL (<a href="https://www.cnil.fr">cnil.fr</a>).</p>
 
 <h2>Modifications</h2>
-<p>Cette page peut évoluer avec l'app ; la date en tête indique sa dernière version. Si les données envoyées pour rédiger les fiches changent, l'app vous redemandera votre accord.</p>
+<p>Cette page peut évoluer avec l'app ; la date en tête indique sa dernière version. Si les données envoyées à l'IA changent, l'app vous redemandera votre accord.</p>
 </main>
 </body>
 </html>
